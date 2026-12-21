@@ -44,10 +44,10 @@ const VerificationDetails = () => {
   };
 
   const accountDetails = {
-    accountNumber: "1000121109",
-    accountName: "Chinemerem liberty Sunday",
-    bank: "ASSETS MFB",
-    amount: "30,250",
+    accountNumber: "1487266860",
+    accountName: "Ringjul Samson",
+    bank: "SMARTCASH PSB",
+    amount: "18,500",
   };
 
   const copyToClipboard = (text: string, label: string) => {
